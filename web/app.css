@@ -1,0 +1,261 @@
+:root {
+  --navy: #10223a;
+  --teal: #1e8e8a;
+  --fond: #f2f5f8;
+  --carte: #ffffff;
+  --texte: #2b333d;
+  --gris: #6b7683;
+  --bord: #d9e1ea;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  background: var(--fond);
+  color: var(--texte);
+}
+
+header {
+  background: var(--navy);
+  color: #fff;
+  padding: 1.1rem 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.marque {
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.sous-titre {
+  font-size: 0.78rem;
+  color: #9fb0c4;
+}
+
+nav {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+nav button {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #dbe4ee;
+  border-radius: 999px;
+  padding: 0.4rem 0.9rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+nav button:hover {
+  border-color: var(--teal);
+}
+
+nav button.actif {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: #fff;
+  font-weight: 600;
+}
+
+main {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+h2 {
+  font-size: 1.25rem;
+  color: var(--navy);
+  margin: 0.5rem 0 1rem;
+}
+
+h3 {
+  font-size: 1rem;
+  color: var(--navy);
+  margin: 1.4rem 0 0.6rem;
+}
+
+.vue {
+  display: none;
+}
+
+.vue.actif {
+  display: block;
+}
+
+.cartes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 0.8rem;
+}
+
+.carte {
+  background: var(--carte);
+  border: 1px solid var(--bord);
+  border-left: 3px solid var(--teal);
+  border-radius: 6px;
+  padding: 0.8rem 1rem;
+}
+
+.carte .valeur {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.carte .libelle {
+  font-size: 0.8rem;
+  color: var(--gris);
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.2rem;
+}
+
+article {
+  background: var(--carte);
+  border: 1px solid var(--bord);
+  border-radius: 6px;
+  padding: 0.4rem 1rem 1rem;
+}
+
+.recherche {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: end;
+  background: var(--carte);
+  border: 1px solid var(--bord);
+  border-radius: 6px;
+  padding: 0.8rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.recherche label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+  color: var(--gris);
+}
+
+.recherche input {
+  border: 1px solid var(--bord);
+  border-radius: 4px;
+  padding: 0.45rem 0.6rem;
+  font-size: 0.9rem;
+  width: 200px;
+  color: var(--texte);
+  background: #fff;
+}
+
+.recherche button {
+  background: var(--teal);
+  border: 0;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+.recherche button:hover {
+  background: #17726f;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--carte);
+  border: 1px solid var(--bord);
+  border-radius: 6px;
+  font-size: 0.85rem;
+  margin-bottom: 0.6rem;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.45rem 0.7rem;
+  border-bottom: 1px solid var(--bord);
+  vertical-align: top;
+}
+
+th {
+  background: var(--navy);
+  color: #fff;
+  font-weight: 600;
+}
+
+tbody tr:nth-child(even) {
+  background: #f7f9fc;
+}
+
+tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+button.lien {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--teal);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.note,
+.vide {
+  font-size: 0.85rem;
+  color: var(--gris);
+}
+
+.erreur {
+  background: #fdecec;
+  border: 1px solid #f3b8b8;
+  color: #8c2020;
+  border-radius: 6px;
+  padding: 0.7rem 1rem;
+  margin-top: 1rem;
+}
+
+.titre-bloc {
+  font-size: 0.95rem;
+  color: var(--navy);
+  margin: 1.2rem 0 0.5rem;
+}
+
+footer {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem 2rem;
+  font-size: 0.78rem;
+  color: var(--gris);
+}
+
+code {
+  background: #e7edf4;
+  border-radius: 3px;
+  padding: 0 0.25rem;
+}

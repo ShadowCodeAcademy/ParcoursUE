@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ParcoursUE - interface</title>
+    <link rel="stylesheet" href="app.css" />
+    <script src="config.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="marque">
+        <span class="logo">ParcoursUE</span>
+        <span class="sous-titre">scolarite et prerequis - IFT533 P09</span>
+      </div>
+      <nav id="onglets">
+        <button type="button" data-vue="ensemble" class="actif">Vue d'ensemble</button>
+        <button type="button" data-vue="etudiants">Etudiants</button>
+        <button type="button" data-vue="ue">UE et prerequis</button>
+        <button type="button" data-vue="reussite">Reussite</button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="vue-ensemble" class="vue actif">
+        <h2>Vue d'ensemble</h2>
+        <div id="cartes" class="cartes"></div>
+        <div class="grille">
+          <article>
+            <h3>Moyennes par promotion</h3>
+            <div id="promotions"></div>
+          </article>
+          <article>
+            <h3>Repartition par filiere</h3>
+            <div id="filieres"></div>
+          </article>
+        </div>
+        <h3>Cycles de prerequis</h3>
+        <div id="cycles"></div>
+      </section>
+
+      <section id="vue-etudiants" class="vue">
+        <h2>Etudiants</h2>
+        <form id="form-releve" class="recherche">
+          <label for="matricule">Matricule</label>
+          <input id="matricule" name="matricule" placeholder="ex. ETU000123" autocomplete="off" />
+          <button type="submit">Afficher le releve</button>
+        </form>
+        <div id="releve"></div>
+
+        <form id="form-sous-moyenne" class="recherche">
+          <label for="seuil">Moyenne max</label>
+          <input id="seuil" name="seuil" type="number" min="0" max="20" step="0.5" value="10" />
+          <button type="submit">Etudiants sous la moyenne</button>
+        </form>
+        <div id="sous-moyenne"></div>
+      </section>
+
+      <section id="vue-ue" class="vue">
+        <h2>UE et prerequis</h2>
+        <form id="form-ue" class="recherche">
+          <label for="code-ue">Code UE</label>
+          <input id="code-ue" name="code" placeholder="ex. UE-GL-401" autocomplete="off" />
+          <button type="submit">Consulter</button>
+        </form>
+        <div id="ue"></div>
+        <div id="prerequis"></div>
+        <div id="bloques"></div>
+      </section>
+
+      <section id="vue-reussite" class="vue">
+        <h2>Reussite</h2>
+        <p class="note">
+          Taux de reussite par UE (pipeline d'agregation MongoDB) et UE goulots
+          d'etranglement (croisement avec les dependances du graphe Neo4j).
+        </p>
+        <div id="reussite-ue"></div>
+        <div id="goulots"></div>
+      </section>
+
+      <p id="erreur" class="erreur" hidden></p>
+    </main>
+
+    <footer>
+      MongoDB (replica set rs0) + Neo4j - API REST documentee sur <code>/</code>
+    </footer>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

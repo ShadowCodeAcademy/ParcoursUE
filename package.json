@@ -1,0 +1,30 @@
+{
+  "name": "ift533-2026-p09-parcoursue",
+  "version": "1.0.0",
+  "private": false,
+  "description": "ParcoursUE - scolarite et prerequis (MongoDB + Neo4j) - IFT533 NoSQL, IUT Universite de Ngaoundere",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/seed/run.js",
+    "seed:demo": "node src/seed/run.js --students=800 --graph=passed",
+    "init:db": "node src/db/schema-cli.js",
+    "bench": "node scripts/bench.js",
+    "panne": "node scripts/panne.js",
+    "concurrence": "node scripts/concurrence.js",
+    "cycle": "node scripts/cycle.js",
+    "demo": "bash scripts/demo.sh",
+    "test": "node --test tests/*.test.js",
+    "test:integration": "RUN_INTEGRATION=1 node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "express": "4.21.2",
+    "mongodb": "6.13.0",
+    "neo4j-driver": "5.28.1"
+  }
+}
