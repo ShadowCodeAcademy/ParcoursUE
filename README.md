@@ -14,7 +14,7 @@ Année académique 2026-2027 - Sujet **P09** (« ParcoursUE : scolarité et pré
 | Notion mise en avant | Graphe de prérequis, détection de cycles |
 | Volume généré | 5 000 étudiants, 300 UE, 200 000 notes |
 | API | Node.js 22 / Express, REST documentée (voir plus bas) |
-| Auteurs | LISSOUBO SOBSOUKA Anicet Maiche, KEMGANG KONNY |
+| Auteurs | LISSOUBO SOBSOUKA Anicet, MAICHE KEMGANG KONNY |
 
 ---
 
