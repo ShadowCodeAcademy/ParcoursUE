@@ -18,7 +18,7 @@ Année académique 2026-2027 - Sujet **P09** (« ParcoursUE : scolarité et pré
 
 ---
 
-## 1. Demarrage en 4 commandes (E12)
+## 1. Demarrage (E12)
 
 Prérequis : **Git** et **Docker** (Docker Desktop avec Compose v2). Rien d'autre.
 
@@ -65,7 +65,7 @@ docker compose exec mongo1 mongosh -u parcoursue -p changeme-dev-only --authenti
 
 ---
 
-## 2. Les 8+ requêtes métier (E2)
+## 2. Les requêtes métier (E2)
 
 La fiche du sujet impose Q1 à Q5 ; le binome les complète à dix pour couvrir
 le modèle et l'analytique. Chaque requête est disponible par l'API et par un
@@ -282,14 +282,6 @@ bibliotheque, aucun serveur supplementaire. Quatre vues :
 
 L'interface ne fait que des lectures : la saisie de note (E5) reste une route
 protegee par `x-api-key`, volontairement non exposee dans la page.
-
-### Deploiement sur Vercel
-
-Une copie statique de l'interface est fournie dans le dossier `web/`
-(`web/README.md`). Elle pointe vers l'API backend via la variable
-d'environnement `API_BASE_URL` et se deploie sur Vercel sans toucher au
-backend Docker. Le backend doit etre expose publiquement (URL HTTPS) et
-autoriser l'origine Vercel via `CORS_ORIGIN` (voir `.env`).
 
 ---
 
