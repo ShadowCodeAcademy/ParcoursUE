@@ -1,1 +1,18 @@
+# Dépendances
+node_modules/
 
+# Variables d'environnement
+.env
+.env.local
+
+# Logs et couverture de tests
+*.log
+coverage/
+
+# Données générées
+data/generated/
+data/*.ndjson
+
+# Fichiers système (macOS / Windows)
+.DS_Store
+Thumbs.db
